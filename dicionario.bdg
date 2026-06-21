@@ -1,0 +1,132 @@
+peleja inteirinho abrir_budega() {
+
+    um inteirinho de opcao = -1;
+
+    arrudeia(opcao != 0){
+
+    berra("=====================================\n");
+    berra("+*+*+*+*+*DICIONARIO CEARENCES*+*+*+*\n");
+    berra("=====================================\n");
+    berra("1  - Espinhela\n");
+    berra("2  - Rumacao\n");
+    berra("3  - Aperrear\n");
+    berra("4  - Imbira\n");
+    berra("5  - Sintinela\n");
+    berra("6  - Peba\n");
+    berra("7  - Fungar\n");
+    berra("8  - Braguia\n");
+    berra("9  - Fuleiragi\n");
+    berra("10 - Galego\n");
+    berra("11 - Mangar\n");
+    berra("12 - Marmota\n");
+    berra("13 - Relar\n");
+    berra("14 - Rudia\n");
+    berra("15 - Peba\n");
+    berra("16 - Ispritu\n");
+    berra("17 - Rebolar\n");
+    berra("18 - Fubazada\n");
+    berra("19 - Seco do quinze\n");
+    berra("20 - Vixe\n");
+    berra("Para sair digite 0\n");
+    berra("=====================================\n");
+    berra("+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*\n");
+    berra("=====================================\n");
+
+    berra("\nEscolha pelo numero uma palavra: ");
+    escuta("%d", opcao acolá);
+
+    escolhe_ai (opcao) {
+
+        causo 1:
+            berra("Espinhela: Coluna ou as costas em geral.\n");
+            desmantela;
+
+        causo 2:
+            berra("Rumacao: Comportamento ou situação sem explicacao e sem um aparente sentido.\n");
+            desmantela;
+
+        causo 3:
+            berra("Aperrear: Incomodar, preocupar ou deixar nervoso.\n");
+            desmantela;
+
+        causo 4:
+            berra("Imbira: Pedaco de pano, retalho velho.\n");
+            desmantela;
+
+        causo 5:
+            berra("Sintinela: Vigilia, principalmente atribuida a velorios.\n");
+            desmantela;
+
+        causo 6:
+            berra("Peba: Tatu. Algo ou alguém ruim, situacao nao empolgante.\n");
+            desmantela;
+
+        causo 7:
+            berra("Fungar: Cheirar.\n");
+            desmantela;
+
+        causo 8:
+            berra("Braguia: Ziper de roupa.\n");
+            desmantela;
+
+        causo 9:
+            berra("Fuleiragi: Algo sem qualidade.\n");
+            desmantela;
+
+        causo 10:
+            berra("Galego: Pessoa de pele clara ou cabelo claro. Loiro. Tasso Jereissati. Tipo de vendedor ambulante comum nos bairros de cidades pequenas.\n");
+            desmantela;
+
+        causo 11:
+            berra("Mangar: Zombar, tirar com a cara, rir de alguém.\n");
+            desmantela;
+
+        causo 12:
+            berra("Marmota: Situacao ou pessoa estranha ou engracada.\n");
+            desmantela;
+
+        causo 13:
+            berra("Relar: Encostar, se aproximar.\n");
+            desmantela;
+
+        causo 14:
+            berra("Rudia: Forma circular feita de improvoso geralmente com pano ou outro tecido que e colocado sobre a cabeca e serve como suporte para o transporte de pote ou balde sobre ela.\n");
+            desmantela;
+
+        causo 15:
+            berra("Peba: Algo ruim, feio ou de baixa qualidade.\n");
+            desmantela;
+
+        causo 16:
+            berra("Ispritu: Vondade.\n");
+            desmantela;
+
+        causo 17:
+            berra("Rebolar: Jogar ou arremessar algo.\n");
+            desmantela;
+
+        causo 18:
+            berra("Fubazada: Pessoa que nao merece respeito. Pessoa feia.\n");
+            desmantela;
+
+        causo 19:
+            berra("Seco do quinze: Pessoa extremamente magra, usada geralmete como ofensa. Calago seco. Referencia direta Grande Seca que assolou o sertao nordestino em 1915\n");
+            desmantela;
+
+        causo 20:
+            berra("Vixe: Expressao de surpresa, susto ou preocupacao.\n");
+            desmantela;
+
+        causo 0:
+            berra("Vai Timbora...");
+            desmantela;
+
+            se_num_tiver:
+                berra("Opcao invalida! Tente novamente.\n");
+        }
+
+        berra("\n");
+    }
+
+    devolve 0;
+}
